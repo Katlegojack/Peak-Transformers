@@ -1,37 +1,67 @@
-Sentinel AI: Intelligent Fraud Detection for Standard Bank
-Executive Summary
-Sentinel AI is not just a machine learning model; it is an operational decision-support platform designed to protect Standard Bank’s revenue while preserving customer trust. By analyzing transaction patterns in real-time, our system successfully identifies 90.6% of fraudulent activity with a minimal false positive rate of 0.04%, preventing an estimated R3.85 Million in potential fraud losses daily.
-Business Impact (Daily Simulation)
-Metric
-Value
-Business Meaning
-Fraud Detected
-154
-Fraudulent transactions successfully intercepted before loss.
-Legitimate Protected
-127,027
-Genuine customers experienced zero friction or interruption.
-False Alarms
-56
-Only 0.04% of legitimate users faced additional verification (OTP/Biometric).
-Money Saved
-~R3.85M
-Estimated value of prevented fraud based on average transaction size.
-Missed Fraud
-16
-The remaining risk exposure requiring continuous model tuning.
-How It Works
-Instead of binary "Block/Allow" decisions, Sentinel AI uses a probabilistic workflow:
-XGBoost Model: Assigns a risk probability to every transaction based on features like orig_balance_diff, amount, and type.
-Business Rules Engine: Routes transactions dynamically:
-<30% Risk: Approved instantly.
-30–70% Risk: Trigger step-up authentication (OTP/FaceID).
->70% Risk: Held for analyst review.
-Explainability: Provides analysts with specific reasons for flags (e.g., "Origin balance emptied + High-value CASH_OUT"), reducing investigation time by prioritizing high-risk cases.
-Key Performance Indicators
-Detection Rate: 90.59% (Recall)
-Precision: 73.33% (High confidence in flagged alerts)
-Customer Friction: <1% unnecessary interventions
-Operational Efficiency: Analysts focus only on the top 10% highest-risk alerts rather than reviewing all suspicious activity manually.
-Conclusion
-Sentinel AI shifts the conversation from technical accuracy to business outcomes. It delivers reduced financial losses, faster operational response times, and stronger regulatory compliance without compromising the genuine customer experience.
+Sentinel AI – Intelligent Fraud Detection & Decision Support Platform
+
+Sentinel AI is an AI-powered fraud detection and decision support platform designed to help financial institutions detect, explain, and respond to suspicious mobile money transactions in real time.
+
+Built for the DSClub Fraud Detection Hackathon, the platform combines machine learning with explainable AI and interactive analytics to transform raw transaction data into actionable insights for fraud analysts, compliance teams, and banking executives.
+
+Unlike traditional fraud detection systems that simply classify transactions as fraudulent or legitimate, Peak Sentinel AI provides contextual explanations, risk assessment, and recommended actions, enabling faster and more informed decision-making.
+
+Key Features
+Intelligent fraud detection using XGBoost
+Real-time fraud risk scoring
+Explainable AI insights for every prediction
+Not
+Transaction investigation workspace
+Feature importance visualization
+Confusion matrix and model performance analytics
+Fraud trend analysis
+Case management support
+Decision
+Executive-level fraud monitoring
+Technology Stack
+Python
+XGBoost
+Pandas
+NumPy
+Scikit-learn
+Matplotlib
+Seaborn
+HTML
+CSS
+JavaScript
+Chart.js
+Project Workflow
+Transaction Data
+        │
+        ▼
+ Data Cleaning & Feature Engineering
+        │
+        ▼
+   XGBoost Fraud Detection Model
+        │
+        ▼
+ Fraud Probability & Risk Assessment
+        │
+        ▼
+ Explainable AI Insights
+        │
+        ▼
+ Decision Support Engine
+        │
+        ▼
+ Interactive Fraud Operations Dashboard
+Business Impact
+
+Peak Sentinel AI helps financial institutions:
+
+Detect fraudulent transactions with high accuracy
+Reduce financial losses
+Minimize false positives
+Accelerate fraud investigations
+Improve customer trust and operational efficiency
+Support compliance and risk management through explainable AI
+
+
+TEAM: Peak Transformers
+
+"Transforming data into intelligent decisions that protect the future of digital finance."
