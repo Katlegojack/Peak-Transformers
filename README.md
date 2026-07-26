@@ -140,34 +140,6 @@ Sentinel AI enables financial institutions to:
 
 ---
 
-##  Project Structure
-
-```text
-SentinelAI/
-│
-├── data/
-│   ├── raw/
-│   └── processed/
-│
-├── notebooks/
-│
-├── models/
-│
-├── dashboard/
-│
-├── static/
-│
-├── templates/
-│
-├── screenshots/
-│
-├── app.py
-├── requirements.txt
-└── README.md
-```
-
----
-
 ##  Installation
 
 Clone the repository:
