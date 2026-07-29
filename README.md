@@ -33,6 +33,7 @@ The platform aims to:
 ##  Key Features
 
 -  AI-powered fraud detection using XGBoost
+-  Logistic regression, random forest, and decision trees were also used in this hack
 -  Real-time fraud risk scoring
 -  Explainable AI insights
 -  Transaction investigation workspace
